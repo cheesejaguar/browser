@@ -93,7 +93,6 @@ async fn main() -> Result<()> {
 
     // Open the URL
     if args.url != "about:blank" {
-        info!("Opening: {}", args.url);
         let page = engine.open_url(&args.url).await?;
 
         // Wait for load
