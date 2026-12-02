@@ -74,7 +74,7 @@ impl Page {
         *self.progress.write() = 0.5;
 
         // Load content (placeholder - would use networking crate)
-        tracing::info!("Navigating to: {}", parsed_url);
+        tracing::info!("Navigation started");
 
         // Simulate page load completion
         *self.progress.write() = 1.0;
